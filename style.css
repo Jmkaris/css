@@ -1,0 +1,123 @@
+/* Reset some basic elements */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+}
+
+/* ===== GRID LAYOUT FOR MAIN STRUCTURE ===== */
+.container {
+    display: grid;
+    grid-template-columns: 3fr 1fr;
+    gap: 20px;
+    padding: 20px;
+}
+
+/* Header */
+header {
+    background: #333;
+    color: #fff;
+    text-align: center;
+    padding: 20px 0;
+}
+
+/* Navigation using Flexbox */
+nav {
+    background: #555;
+}
+
+.nav-links {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    list-style: none;
+    padding: 10px;
+}
+
+.nav-links li {
+    margin: 10px;
+}
+
+.nav-links a {
+    color: #fff;
+    text-decoration: none;
+    padding: 8px 16px;
+    background-color: #777;
+    border-radius: 5px;
+    transition: background 0.3s;
+}
+
+.nav-links a:hover {
+    background-color: #999;
+}
+
+/* Main Content */
+main {
+    background: #f4f4f4;
+    padding: 20px;
+}
+
+/* Flexbox for cards */
+.cards {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 15px;
+}
+
+.card {
+    flex: 1 1 calc(33.33% - 10px);
+    background: #ddd;
+    padding: 20px;
+    border-radius: 5px;
+    text-align: center;
+}
+
+/* Sidebar */
+aside {
+    background: #eee;
+    padding: 20px;
+}
+
+/* Footer */
+footer {
+    background: #333;
+    color: #fff;
+    text-align: center;
+    padding: 15px 0;
+    margin-top: 20px;
+}
+
+/* ===== MEDIA QUERIES ===== */
+
+/* Tablets */
+@media (max-width: 900px) {
+    .container {
+        grid-template-columns: 2fr 1fr;
+    }
+
+    .card {
+        flex: 1 1 calc(50% - 10px);
+    }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+    .container {
+        grid-template-columns: 1fr;
+    }
+
+    .card {
+        flex: 1 1 100%;
+    }
+
+    .nav-links {
+        flex-direction: column;
+        align-items: center;
+    }
+}
